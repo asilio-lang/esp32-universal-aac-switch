@@ -6,4 +6,8 @@ I will be using a PRC Accent device for the target device. Based on a multimeter
 
 I will use two P2N2222A NPN transistors to act as relays to trigger the switch. 
 
-Per the spec sheet, the transistor is fully on when Base-Emitter voltage Vbe > 0.6v with a maximum of 1.2v permitted, collector current $I_C = 150$ mA and base current $I_B=15$ mA
+Per the spec sheet, the transistor is fully on when Base-Emitter voltage $V_{BE} > 0.6v$ with a maximum of 1.2v permitted, collector current $I_C = 150$ mA and base current $I_B=15$ mA.
+
+Suppose we wish to calculate the Base resistor ($R_b$) required to switch the NPN transistor "ON", given that the input voltage is $V_{in}=3.3v$ (provided by the Arduino) and that we wish to limit the currents to $I_C = 4mA$  and $I_B=20\mu A$:
+
+$$R_B=\frac{V_{in}-V_{BE}}{I_B}=\frac{3.3-0.6}{20\times 10^{-6}}=135k\Omega$$
