@@ -1,6 +1,9 @@
 # Prototyping 
 
-To begin with, I will be working with the Uno style Wemos D1 R32 and the basic sketches provided by espressif, namely the WiFiClientBasic sketch and the WiFiAccessPoint sketch. The goal will be 3 total esp32 devices, two to act as the wireless switches (or more potentially) and one to act as the Wifi Access point and use a 3.5mm jack to transmit the button press to either the A or B 3.5mm jack on the AAC device. 
+To begin with, I will be working with two Uno style Wemos D1 R32 and the basic sketches provided by espressif, namely the WiFiClientBasic sketch and the WiFiAccessPoint sketch. Ultimately, I will switch over to the smaller esp32 nano after prototyping with the larger devices. The goal will be 3 total esp32 devices, two to act as the wireless switches (or more potentially) and one to act as the Wifi Access point and use a 3.5mm jack to transmit the button press to either the A or B 3.5mm jack on the AAC device. 
 
 I will be using a PRC Accent device for the target device. Based on a multimeter probe, the 3.5 mm jack holds a 3.3v and when connected to ground, will register a button press. 
 
+I will use two P2N2222A NPN transistors to act as relays to trigger the switch. 
+
+Per the spec sheet, the transistor is fully on when Base-Emitter voltage Vbe > 0.6v with a maximum of 1.2v permitted, collector current $I_C = 150$ mA and base current $I_B=15$ mA
