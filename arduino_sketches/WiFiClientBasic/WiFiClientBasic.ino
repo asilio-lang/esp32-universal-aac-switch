@@ -57,7 +57,7 @@ void loop() {
   //uncomment this line to send an arbitrary string to the server
   //client.print("Send this data to the server");
   //uncomment this line to send a basic document request to the server
-  client.print("GET /L\r");
+  client.print("GET /A_ON\r");
 
   int maxloops = 0;
 
@@ -75,7 +75,7 @@ void loop() {
   }
 
   delay(1000);
-  client.print("GET /H\r");
+  client.print("GET /A_OFF\r");
   maxloops = 0;
 
   //wait for the server's reply to become available
